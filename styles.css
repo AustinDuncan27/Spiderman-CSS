@@ -1,0 +1,49 @@
+body {background-color: blue;}
+
+img {
+  border-radius: 50%;
+}
+.circle {
+  border-radius: 50%;
+}
+
+#red-bg {
+  background-color: black;
+}
+
+h1 {
+  font-size: 200px;
+  color: red;
+}
+
+h2 {
+  background-color: ghostwhite;
+  height: 50px;
+  margin: 50px;
+  padding: 25px;
+}
+
+div {
+ border-radius: 50%;
+      height: 75px;
+      width: 75px;
+      background-color: red;
+      margin 70px 70px 70px 70px;
+      padding: 70px;
+      border: 50px groove gray
+}
+
+p {
+  font-size: 75px;
+  background-color: firebrick;
+}
+
+li {
+  font-size: 45px;
+  color: red;
+  background-color: wheat;
+}
+
+h3 {
+  font-size: 60px;
+}
